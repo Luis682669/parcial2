@@ -1,0 +1,158 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+    <meta http-equiv="Content-Type" content="text/html" charset="UTF-8">
+    <title>Base de Datos NoSQL</title>
+    <link rel="stylesheet" href="CSS/lab6.css">
+</head>
+
+<body>
+    <div id="contenedor">
+
+        <header id="header">
+            <h1>Base de Datos NoSQL</h1>
+            <p class="lead">¿Qué son y cómo funcionan las bases de datos NoSQL?</p>
+        </header>
+
+        <div class="navbar">
+            <nav id="barra">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Info.html">Qué es NoSQL</a></li>
+                    <li><a href="tipos.html">Tipos</a></li>
+                    <li><a href="videos.html">Videos</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+
+        <div class="post" id="post-uno">
+
+            <div class="post-header">
+                <h3>Introducción a las Bases de Datos NoSQL</h3>
+                <div class="imagen-central">
+                    <img src="imgP/bdnoSQL.jpg" alt="Diagrama de Base de Datos NoSQL" height="350px" width="700px">
+                </div>
+                <p class="subtitulo">
+                    Publicado el <time datetime="2025-11-02 17:35">2 de Noviembre de 2025 a las 17:35</time> |
+                    Categorías: <a href="#">bases de datos</a>, <a href="#">tecnología</a>, <a href="#">NoSQL</a>
+                </p>
+            </div>
+
+            <div class="post-body">
+                <p>
+                    Las bases de datos <strong>NoSQL</strong> (Not Only SQL) son sistemas de almacenamiento de datos diseñados
+                    para manejar grandes volúmenes de información no estructurada o semiestructurada.
+                    A diferencia de las bases de datos relacionales tradicionales, NoSQL no utiliza tablas ni relaciones fijas.
+                    Esto permite una <em>mayor flexibilidad, escalabilidad y velocidad</em> en entornos con grandes cantidades de datos.
+                </p>
+
+                <p>
+                    Entre las ventajas más destacadas de las bases de datos NoSQL se encuentran:
+                    la capacidad para escalar horizontalmente, el soporte para datos distribuidos
+                    y el manejo eficiente de grandes volúmenes de información (Big Data).
+                </p>
+
+                <nav id="tabla">
+                    <table>
+                        <tr>
+                            <th>Tipo de Base de Datos NoSQL</th>
+                            <th>Ejemplo</th>
+                            <th>Uso Principal</th>
+                        </tr>
+                        <tr>
+
+                            <td class="tipo" data-tipo="clave-valor">Clave-Valor</td>
+                            <td>Redis</td>
+                            <td>Almacenamiento en caché y sesiones</td>
+                        </tr>
+                        <tr>
+                            <td class="tipo" data-tipo="documentos">Documentos</td>
+                            <td>MongoDB</td>
+                            <td>Aplicaciones web con datos flexibles en JSON</td>
+                        </tr>
+                        <tr>
+                            <td class="tipo" data-tipo="columnas">Columnas</td>
+                            <td>Cassandra</td>
+                            <td>Grandes volúmenes de datos distribuidos</td>
+                        </tr>
+                        <tr>
+                            <td class="tipo" data-tipo="grafos">Grafos</td>
+                            <td>Neo4j</td>
+                            <td>Relaciones complejas entre datos (redes sociales, recomendaciones)</td>
+                        </tr>
+                    </table>
+					
+                </nav>
+
+                <p>
+                    En resumen, NoSQL es ideal para proyectos donde la estructura de los datos cambia con frecuencia o se requiere
+                    un alto rendimiento en consultas distribuidas. Sin embargo, no sustituye completamente a SQL;
+                    más bien, ambas tecnologías se complementan según el tipo de aplicación.
+                </p>
+            </div>
+        </div>
+
+        <div class="post" id="post-dos">
+
+            <div class="post-header">
+                <h3>Ejemplos Visuales de Bases de Datos NoSQL</h3>
+                <div class="imagen-central">
+                    <img src="imgP/Ejemplo3.png" alt="Logo de MongoDB" height="350px" width="600px">
+                </div>
+                <p class="subtitulo">
+                    Publicado el <time datetime="2025-11-02 19:12">2 de Noviembre de 2025 a las 19:12</time> |
+                    Categorías: <a href="#">tecnología</a>, <a href="#">NoSQL</a>, <a href="#">Big Data</a>
+                </p>
+            </div>
+
+            <div class="post-body">
+                <p>
+                    A continuación se muestran algunos ejemplos de bases de datos NoSQL populares.
+                    Cada una utiliza un modelo diferente para adaptarse a las necesidades específicas de los desarrolladores y empresas.
+                </p>
+
+                <nav id="tablaimg">
+                    <table>
+                        <tr>
+                            <td><img src="imgP/DiagramaRedis.jpg" alt="Diagrama de Redis" height="250px" width="450px"></td>
+                            <td><img src="imgP/EstructuradeMongoDB.png" alt="Estructura de MongoDB" height="250px" width="450px"></td>
+                        </tr>
+                        <tr>
+                            <td><img src="imgP/cassandra.png" alt="Cluster de Cassandra" height="250px" width="450px"></td>
+                            <td><img src="imgP/Neo.png" alt="Grafo de Neo4j" height="250px" width="450px"></td>
+                        </tr>
+                    </table>
+                </nav>
+
+                <p>
+                    Estas bases de datos son ampliamente utilizadas por empresas como Facebook, Netflix, Amazon y Google,
+                    donde la escalabilidad y la velocidad de procesamiento de datos son esenciales.
+                </p>
+            </div>
+        </div>
+
+        <footer>
+            <h4>¡Suscríbete para aprender más sobre Bases de Datos NoSQL y Big Data!</h4>
+            <form>
+                <fieldset>
+                    <label>Nombre: <input type="text" name="nombre"></label>
+                    <label>Email: <input type="email" name="mail"></label>
+
+                    <br><br>
+
+                    <label>
+                        Acepto las condiciones de la suscripción
+                        <input type="checkbox" name="condiciones">
+                    </label>
+
+                    <br><br>
+
+                    <input type="submit" name="suscribir" value="¡Suscribirme!" class="submitbutton">
+                </fieldset>
+            </form>
+        </footer>
+
+    </div>
+</body>
+</html>
